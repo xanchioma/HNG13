@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Card</title>
+</head>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profile Card</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #ece8ec;
+      margin: 0;
+      padding: 0;
+    }
+    .profile-card {
+      background: #f0ecf0;
+      max-width: 350px;
+      margin: 40px auto;
+      border-radius: 16px;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.1);
+      padding: 24px;
+      text-align: center;
+    }
+    figure {
+      margin: 0;
+    }
+    .picture {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid #0077b6;
+    }
+    figcaption {
+      margin-top: 12px;
+      font-weight: bold;
+      font-size: 1.2em;
+    }
+    .bio {
+      margin: 16px 0;
+      color: #555;
+    }
+    nav ul {
+      list-style: none;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      gap: 16px;
+      margin-bottom: 16px;
+    }
+    nav ul li a {
+      text-decoration: none;
+      color: #0077b6;
+      font-size: 1.2em;
+    }
+    section {
+      margin: 16px 0;
+      text-align: left;
+    }
+    section h3 {
+      margin-bottom: 8px;
+      font-size: 1em;
+      color: #0077b6;
+    }
+    ul.hobbies, ul.dislikes {
+      list-style: disc inside;
+      margin: 0 0 8px 0;
+      padding: 0;
+    }
+    .date {
+      margin-top: 16px;
+      font-size: 0.9em;
+      color: #888;
+    }
+    /* Responsive styles */
+    @media (max-width: 600px) {
+      .profile-card {
+        max-width: 95vw;
+        padding: 12px;
+      }
+      .avatar {
+        width: 80px;
+        height: 80px;
+      }
+    }
+    @media (min-width: 601px) and (max-width: 900px) {
+      .profile-card {
+        max-width: 70vw;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="profile-card">
+    <figure>
+      <img src="WhatsApp Image 2025-10-17 at 07.29.00_00fa912b.jpg" alt="picture"  class="picture">
+      <figcaption>Chukwu Chioma Sandra</figcaption>
+    </figure>
+    <p class="bio">My name is Chioma Chukwu, I'm a Web developer passionate about building accessible and responsive web applications.</p>
+    <nav>
+      <ul>
+        <li><a href="https://twitter.com/" target="_blank">Twitter</a></li>
+        <li><a href="https://github.com/" target="_blank">GitHub</a></li>
+        <li><a href="https://linkedin.com/" target="_blank">LinkedIn</a></li>
+      </ul>
+    </nav>
+    <section>
+      <h3>Hobbies</h3>
+      <ul class="hobbies">
+        <li>Coding</li>
+        <li>Dancing</li>
+        <li>Traveling</li>
+        <li>Reading</li>
+        <li>Cleaning</li>
+      </ul>
+      <h3>Dislikes</h3>
+      <ul class="dislikes">
+        <li>Spam emails</li>
+        <li>Procrastination</li>
+        <li>Making new friends</li>
+        <li>Going out</li>
+      </ul>
+    </section>
+    <div class="date" id="current-date"></div>
+  </div>
+  <script>
+    document.getElementById('current-date').textContent = "Date: " + new Date().toLocaleString();
+  </script>
+</body>
+</html>
+<body>
+    
+</body>
+</html>
