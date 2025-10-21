@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+    
+    <link rel="stylesheet" href="css/styles.css" />
+
+</head>
+<body>
+  <header class="site-header" role="banner">
+    <div class="container">
+      <h1 class="site-title">Contact</h1>
+      <nav aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="Contact.html" aria-current="page">Contact</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="container" role="main">
+    <section aria-labelledby="contact-heading" class="card">
+      <h2 id="contact-heading">Get in touch</h2>
+      <p class="lead">Have a question or feedback? Use the form below.</p>
+
+      <form id="contact-form" novalidate aria-describedby="form-instructions">
+        <p id="form-instructions" class="sr-only">
+          All fields are required. Use tab to navigate. Errors are announced and linked to the related input.
+        </p>
+
+        <div class="form-row">
+          <label for="name">Full name<span aria-hidden="true">*</span></label>
+          <input
+            id="name"
+            name="name"
+            type="text"
+            required
+            data-testid="test-contact-name"
+            aria-required="true"
+            aria-describedby="error-name"
+          />
+          <p id="error-name" class="error" role="alert" aria-live="assertive" data-testid="test-contact-error-name"></p>
+        </div>
+
+        <div class="form-row">
+          <label for="email">Email<span aria-hidden="true">*</span></label>
+          <input
+            id="email"
+            name="email"
+            type="email"
+            required
+            data-testid="test-contact-email"
+            aria-required="true"
+            aria-describedby="error-email"
+          />
+          <p id="error-email" class="error" role="alert" aria-live="assertive" data-testid="test-contact-error-email"></p>
+        </div>
+
+        <div class="form-row">
+          <label for="subject">Subject<span aria-hidden="true">*</span></label>
+          <input
+            id="subject"
+            name="subject"
+            type="text"
+            required
+            data-testid="test-contact-subject"
+            aria-required="true"
+            aria-describedby="error-subject"
+          />
+          <p id="error-subject" class="error" role="alert" aria-live="assertive" data-testid="test-contact-error-subject"></p>
+        </div>
+
+        <div class="form-row">
+          <label for="message">Message<span aria-hidden="true">*</span></label>
+          <textarea
+            id="message"
+            name="message"
+            rows="6"
+            required
+            minlength="10"
+            data-testid="test-contact-message"
+            aria-required="true"
+            aria-describedby="error-message"
+          ></textarea>
+          <p id="error-message" class="error" role="alert" aria-live="assertive" data-testid="test-contact-error-message"></p>
+        </div>
+
+        <div class="form-actions">
+          <button
+            type="submit"
+            id="submit"
+            data-testid="test-contact-submit"
+            class="btn"
+          >
+            Send message
+          </button>
+        </div>
+
+        <div id="form-success" role="status" aria-live="polite" data-testid="test-contact-success" class="success" hidden>
+          Thank you — your message has been sent.
+        </div>
+
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <p>© <span id="year"></span> — Accessible responsive contact form</p>
+    </div>
+  </footer>
+
+  <script src="js/contact-validation.js" type="module"></script>
+  <script>
+    
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+
+    
+</body>
+</html>
